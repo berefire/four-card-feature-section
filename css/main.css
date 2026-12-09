@@ -6,7 +6,7 @@
 
 /* ========== COMPOSITION ========== */
 @import "./composition/cover.css";
-@import "./composition/page.css";
+@import "./composition/center.css";
 @import "./composition/stack.css";
 @import "./composition/box.css";
 @import "./composition/cards-grid.css";
