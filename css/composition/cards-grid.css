@@ -1,32 +1,38 @@
 .cards-grid {
-    display: grid;
-    gap: var(--space-lg);
+  display: grid;
+  gap: var(--space-lg);
 }
 
 @media (min-width: 48em) {
-    .cards-grid {
-        grid-template-columns: repeat(4, 1fr);
-        grid-template-areas: 
-            ". b b ."
-            "a a c c"
-            ". d d .";
-        
-    }
-
-    .cards-grid > :nth-child(1) { grid-area: a }
-    .cards-grid > :nth-child(2) { grid-area: b }
-    .cards-grid > :nth-child(3) { grid-area: c }
-    .cards-grid > :nth-child(4) { grid-area: d }
+  .card-item--supervisor {
+    grid-area: a;
+  }
+  .card-item--team {
+    grid-area: b;
+  }
+  .card-item--karma {
+    grid-area: c;
+  }
+  .card-item--calculator {
+    grid-area: d;
+  }
+  .cards-grid {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas:
+      ". b b ."
+      "a a c c"
+      ". d d .";
+  }
 }
 
 @media (min-width: 64em) {
-    .cards-grid {
-        grid-template-rows: repeat(4, 1fr);
-        grid-template-columns: repeat(3, 1fr);
-        grid-template-areas:
-            ". b ."
-            "a b d"
-            "a c d"
-            ". c .";
-    }
+  .cards-grid {
+    grid-template-rows: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-areas:
+      ". b ."
+      "a b d"
+      "a c d"
+      ". c .";
+  }
 }
